@@ -21,9 +21,10 @@ export async function fetchMenu(location, meal = null) {
     const json = await res.json();
 
     if (json.error) throw new Error(json.error);
-    if (json._noMenuForPeriod) {
-      return { ...json, _usingMock: false };
-    }
+
+    // Fall back to mock if the scrape returned no usable items
+    const hasItems = json.stations?.some(s => s.items?.length > 0);
+    if (!hasItems) throw new Error('No menu items found for this period');
 
     return json;
   } catch (err) {

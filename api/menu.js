@@ -95,7 +95,8 @@ function parseMenu($, targetMeal, hallName, date) {
 
     if (tag === 'h2') {
       const text = $el.text().trim().toLowerCase();
-      inTargetMeal = text.includes(targetMeal.toLowerCase());
+      const mealNormalized = targetMeal.toLowerCase().replace(/-/g, ' ');
+      inTargetMeal = text.includes(mealNormalized);
       currentStation = null;
       return;
     }
@@ -156,7 +157,13 @@ export default async function handler(req, res) {
 
   try {
     const response = await fetch(url, {
-      headers: { 'User-Agent': 'UMix-Menu-Fetcher/1.0' },
+      headers: {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+        'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
+        'Accept-Language': 'en-US,en;q=0.9',
+        'Cache-Control': 'no-cache',
+        'Referer': 'https://www.umassdining.com/',
+      },
       signal: AbortSignal.timeout(10000),
     });
 

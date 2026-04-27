@@ -46,8 +46,10 @@ export default function Results({ page, selectedHall, menuData, combos, error, o
         <button
           onClick={onRemix}
           disabled={page === 'loading'}
-          className="text-base font-bold px-4 py-2 rounded-lg text-white disabled:opacity-40"
+          className="text-base font-bold px-4 py-2 rounded-lg text-white disabled:opacity-40 transition-colors duration-150"
           style={{ background: '#9D2235' }}
+          onMouseEnter={e => { e.currentTarget.style.background = '#7a1a28'; }}
+          onMouseLeave={e => { e.currentTarget.style.background = '#9D2235'; }}
         >
           Remix ↺
         </button>
@@ -91,23 +93,40 @@ export default function Results({ page, selectedHall, menuData, combos, error, o
                 <MealComboCard key={i} combo={combo} index={i} />
               ))}
             </div>
-            <div className="mt-10 text-center">
-              <button
-                onClick={onRemix}
-                className="px-8 py-3 rounded-xl font-bold text-white text-base border-2"
-                style={{ background: 'white', borderColor: '#9D2235', color: '#9D2235' }}
-                onMouseEnter={e => {
-                  e.currentTarget.style.background = '#9D2235';
-                  e.currentTarget.style.color = 'white';
-                }}
-                onMouseLeave={e => {
-                  e.currentTarget.style.background = 'white';
-                  e.currentTarget.style.color = '#9D2235';
-                }}
-              >
-                Generate New Combos ↺
-              </button>
-              <p className="mt-3 text-xs" style={{ color: '#555555' }}>Same menu, fresh ideas</p>
+            <div className="mt-10 flex flex-col items-center gap-3">
+              <div className="flex gap-3">
+                <button
+                  onClick={onBack}
+                  className="px-8 py-3 rounded-xl font-bold text-base border-2 transition-colors duration-150"
+                  style={{ background: 'white', borderColor: '#9D2235', color: '#9D2235' }}
+                  onMouseEnter={e => {
+                    e.currentTarget.style.background = '#9D2235';
+                    e.currentTarget.style.color = 'white';
+                  }}
+                  onMouseLeave={e => {
+                    e.currentTarget.style.background = 'white';
+                    e.currentTarget.style.color = '#9D2235';
+                  }}
+                >
+                  Go Back
+                </button>
+                <button
+                  onClick={onRemix}
+                  className="px-8 py-3 rounded-xl font-bold text-base border-2 transition-colors duration-150"
+                  style={{ background: 'white', borderColor: '#9D2235', color: '#9D2235' }}
+                  onMouseEnter={e => {
+                    e.currentTarget.style.background = '#9D2235';
+                    e.currentTarget.style.color = 'white';
+                  }}
+                  onMouseLeave={e => {
+                    e.currentTarget.style.background = 'white';
+                    e.currentTarget.style.color = '#9D2235';
+                  }}
+                >
+                  Generate New Combos ↺
+                </button>
+              </div>
+              <p className="text-xs" style={{ color: '#555555' }}>Same menu, fresh ideas</p>
             </div>
           </>
         )}

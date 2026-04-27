@@ -1,0 +1,73 @@
+{
+  "dining_hall": "Hampshire",
+  "meal_period": "Lunch",
+  "date": "2026-04-27",
+  "_usingMock": true,
+  "stations": [
+    {
+      "name": "Soups",
+      "items": [
+        { "name": "Aged Cheddar & Cauliflower Bisque", "dietary_tags": ["vegetarian", "gluten-free"], "description": "" },
+        { "name": "Minestrone Soup", "dietary_tags": ["vegan", "vegetarian", "dairy-free"], "description": "" }
+      ]
+    },
+    {
+      "name": "Entrees",
+      "items": [
+        { "name": "Mediterranean Lentil Veg Gratin w/Feta", "dietary_tags": ["vegetarian", "gluten-free"], "description": "" },
+        { "name": "Nashville Hot Chicken Leg", "dietary_tags": ["gluten-free", "dairy-free"], "description": "" },
+        { "name": "Roasted Garlic Mashed Potatoes", "dietary_tags": ["vegetarian", "gluten-free"], "description": "" },
+        { "name": "Roasted Broccoli", "dietary_tags": ["vegan", "vegetarian", "gluten-free", "dairy-free", "nut-free"], "description": "" }
+      ]
+    },
+    {
+      "name": "Grill Station",
+      "items": [
+        { "name": "Buffalo Chicken Wrap", "dietary_tags": [], "description": "" },
+        { "name": "French Fries", "dietary_tags": ["vegan", "vegetarian", "gluten-free", "dairy-free"], "description": "" },
+        { "name": "Grilled Chicken Breast", "dietary_tags": ["gluten-free", "dairy-free", "nut-free"], "description": "" },
+        { "name": "Black Bean Burger", "dietary_tags": ["vegan", "vegetarian", "dairy-free"], "description": "" }
+      ]
+    },
+    {
+      "name": "Vegetarian Line",
+      "items": [
+        { "name": "Plant Based Sloppy Joe", "dietary_tags": ["vegan", "vegetarian", "dairy-free"], "description": "" },
+        { "name": "Thai Red Curry Tofu", "dietary_tags": ["vegan", "vegetarian", "gluten-free", "dairy-free"], "description": "" },
+        { "name": "Steamed Jasmine Rice", "dietary_tags": ["vegan", "vegetarian", "gluten-free", "dairy-free", "nut-free"], "description": "" }
+      ]
+    },
+    {
+      "name": "Pasta Bar",
+      "items": [
+        { "name": "Penne Pasta", "dietary_tags": ["vegan", "vegetarian", "dairy-free"], "description": "" },
+        { "name": "Marinara Sauce", "dietary_tags": ["vegan", "vegetarian", "gluten-free", "dairy-free"], "description": "" },
+        { "name": "Alfredo Sauce", "dietary_tags": ["vegetarian", "gluten-free"], "description": "" }
+      ]
+    },
+    {
+      "name": "Pizza",
+      "items": [
+        { "name": "Cheese Pizza", "dietary_tags": ["vegetarian"], "description": "" },
+        { "name": "Pepperoni Pizza", "dietary_tags": [], "description": "" }
+      ]
+    },
+    {
+      "name": "Sushi",
+      "items": [
+        { "name": "California Roll", "dietary_tags": ["dairy-free"], "description": "" },
+        { "name": "Spicy Tuna Roll", "dietary_tags": ["gluten-free", "dairy-free"], "description": "" },
+        { "name": "Avocado Roll", "dietary_tags": ["vegan", "vegetarian", "gluten-free", "dairy-free"], "description": "" }
+      ]
+    },
+    {
+      "name": "Street Food",
+      "items": [
+        { "name": "Crispy Falafel", "dietary_tags": ["vegan", "vegetarian", "dairy-free"], "description": "" },
+        { "name": "Tzatziki", "dietary_tags": ["vegetarian", "gluten-free"], "description": "" },
+        { "name": "Pita Bread", "dietary_tags": ["vegan", "vegetarian", "dairy-free"], "description": "" },
+        { "name": "Hummus", "dietary_tags": ["vegan", "vegetarian", "gluten-free", "dairy-free", "nut-free"], "description": "" }
+      ]
+    }
+  ]
+}

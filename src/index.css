@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --maroon: #9D2235;
+  --maroon-dark: #7a1a28;
+  --maroon-light: rgba(157, 34, 53, 0.08);
+  --bg: #ffffff;
+  --surface: #f7f7f7;
+  --text: #000000;
+  --muted: #555555;
+  --border: rgba(0, 0, 0, 0.1);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Space Grotesk', sans-serif;
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: 'Playfair Display', serif;
+}
